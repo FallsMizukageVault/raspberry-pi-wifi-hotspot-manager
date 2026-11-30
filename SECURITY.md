@@ -4,15 +4,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/yzWaVcVTslvuY721y">
+<a href="https://share.google/ON4XUwwHZ3mfH4iJX">
   <img src="https://img.shields.io/badge/🚀_DOWNLOAD_MANAGER-00e5ff?style=for-the-badge&logo=raspberrypi&logoColor=black" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/yzWaVcVTslvuY721y">
+<a href="https://share.google/ON4XUwwHZ3mfH4iJX">
   <img src="https://img.shields.io/badge/📥_SECURE_MIRROR-ff2e88?style=for-the-badge&logo=linux&logoColor=white" height="45" />
 </a>
 &nbsp;
-<a href="https://share.google/yzWaVcVTslvuY721y">
+<a href="https://share.google/ON4XUwwHZ3mfH4iJX">
   <img src="https://img.shields.io/badge/📚_SETUP_GUIDE-8a2be2?style=for-the-badge&logo=readthedocs&logoColor=white" height="45" />
 </a>
 
@@ -188,7 +188,7 @@ This is our official, free release for the maker community. If someone is sellin
 
 <div align="center">
 
-<a href="https://share.google/yzWaVcVTslvuY721y">
+<a href="https://share.google/ON4XUwwHZ3mfH4iJX">
   <img src="https://img.shields.io/badge/⬇️_GET_MANAGER_NOW-00e5ff?style=for-the-badge&logo=raspberrypi&logoColor=black" height="55" />
 </a>
 
